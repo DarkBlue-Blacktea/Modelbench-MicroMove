@@ -1,67 +1,113 @@
-# Modelbench-MicroMove
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/13e3e02c-de18-4189-9085-b4be011c48cb" alt="Modelbench-MicroMove" width="900">
+  <img src="https://github.com/user-attachments/assets/13e3e02c-de18-4189-9085-b4be011c48cb" alt="Modelbench-MicroMove" width="720">
 </p>
 
-**Modelbench-MicroMove** is a branch of Modelbench, primarily developed with AI assistance.  
-It is designed to create `.mimodel` character and special block models for [Mine-imator](https://www.mineimator.com/).
+<h1 align="center">Modelbench-MicroMove</h1>
 
-This version builds on the original Modelbench and Modelbench Community Build, adding an **Animation Controller (AC)** core, geometry fixes, Chinese IME protection, Item Sheet improvements, and other quality-of-life features.
+<p align="center">
+  <b>Status:</b> AC V2.1 Controller Core<br>
+  A focused branch of Modelbench with Animation Controller support and targeted improvements.
+</p>
 
-> Current milestone: **AC V2.1 Controller Core**
+<p align="center">
+  <img src="https://img.shields.io/badge/Engine-GameMaker%20Studio%202-000000?style=flat&logo=gamemaker&logoColor=white" alt="GameMaker Studio 2">
+  <img src="https://img.shields.io/badge/Language-GML%20%7C%20C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="GML & C++">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="MIT License">
+</p>
+
+<p align="center">
+  <a href="https://github.com/DarkBlue-Blacktea/Modelbench-MicroMove/releases/latest"><b>⬇️ Download Latest Release</b></a> ·
+  <a href="https://github.com/DarkBlue-Blacktea/Modelbench-MicroMove/issues/new"><b>🐛 Report a Bug / Suggest a Feature</b></a>
+</p>
 
 ---
 
-## Features
+### About Modelbench-MicroMove
 
-### Core Modeling
-- Full support for creating and editing `.mimodel` files
-- Shape types: Part, Block, Plane, 3D Plane, Board, Sphere, Cylinder, Cone, Item Sheet, and more
-- Model mirroring (X / Z axis, with optional texture mirroring)
-- Export to `.obj`
-- Built-in Steve / Alex templates
+**Modelbench-MicroMove** is a branch of Modelbench focused on Animation Controllers and practical quality-of-life fixes.  
+It continues the lineage of the original Modelbench → Modelbench Community Build → Modelbench Reborn+, while concentrating on controller systems, geometry correctness, and better input handling (especially for Chinese IME users).
 
-### Animation Controller (AC V2.1)
+This project is primarily AI-assisted (“vibe-coded”) and is intended as a working experimental branch rather than a full redesign of the Modelbench interface.
+
+---
+
+### Key Features
+
+#### Animation Controller (AC V2.1)
 - Stable `ac_controller_id` persisted on controller parts (legacy files receive an ID on load)
-- Blend modes: `override`, `additive`, `multiply` (with safe fallback)
-- Controller weight clamped to 0–1 and triggers AC evaluation
+- Blend modes: `override`, `additive`, `multiply` (safe fallback to `override`)
+- Controller weight clamped to 0–1 and triggers evaluation
 - Controller copy preserves identity and settings
-- Backward-compatible with existing controller JSON that lacks the new fields
+- Backward-compatible with older controller JSON
 
-### Other Improvements
-- Correct self-rotation for Sphere / Cylinder / Cone
-- Windows 11 Microsoft Pinyin (and similar IME) input protection to reduce accidental hotkey triggers
-- Item Sheet load correctly restores the 3D flag and clamps grid/slot values
+#### Modeling & Geometry
+- Correct self-rotation for **Sphere**, **Cylinder**, and **Cone**
+- Item Sheet improvements (proper 3D flag restore, grid/slot clamping)
 - Pivot Offset “Reset all values” behavior fixed
 - Automatic unique naming for Parts (`Name (1)`, `Name (2)`, …)
-- Home button in the view toolbar
-- Undo / Redo History UI
 - Controller element type (same level as Part, no mesh)
 
+#### Quality of Life
+- Windows 11 Microsoft Pinyin / IME protection (reduces accidental hotkey triggers while composing)
+- Home button in the view toolbar
+- Undo / Redo History UI
+- Full support for existing Modelbench shapes, mirroring, `.obj` export, and Steve/Alex templates
+
 ---
 
-## Download
+### Download
 
-- **Executable**: Download the latest build from [Releases](https://github.com/DarkBlue-Blacktea/Modelbench-MicroMove/releases)
-- **Source code**: Available in this repository (GameMaker project)
+Get the latest **Windows portable (`.zip`)** build from the [Releases](https://github.com/DarkBlue-Blacktea/Modelbench-MicroMove/releases/latest) page.
+
+Source code is also available in this repository (GameMaker project).
 
 ---
 
-## Development Setup
+### Development Notes
 
-This project is built with **GameMaker Studio**.
+- Open `Modelbench.yyp` in GameMaker Studio 2 to build from source.
+- Optional IME Guard DLL can be compiled with `build_ime_guard.bat` (requires Visual Studio / MSVC x64).
+- See the following files for detailed change logs:
+  - `AC_V2.1_CONTROLLER_CORE_NOTES.md`
+  - `REPAIR_NOTES.md`
+  - `ITEM_SHEET_V0.1_README.md` / `ITEM_SHEET_V0.2_README.md`
 
-### Opening the project
-1. Extract the source archive
-2. Open `Modelbench.yyp` in GameMaker
-3. Build and run
+---
 
-### IME Guard DLL (optional, Windows 11 IME protection)
-A build script is provided at the project root:
+### Project Status
 
-```bat
-build_ime_guard.bat
-Requires Visual Studio (MSVC x64)
-Compiles ModelbenchImeGuard.dll and registers it in the project
-If the DLL is missing, the application falls back to basic textbox-focus protection
+This is an experimental / transitional branch.  
+Core controller functionality and several geometry/input fixes are in place, but some controller editor UI features and full runtime validation are still incomplete.
+
+The project respects the original creators. If **Nimi** or **Swooplezz** request removal, it will be taken down.
+
+---
+
+### Credits & Attribution
+
+- **Nimi** — Original Modelbench
+- **Swooplezz** — ModelbenchCB v1.1.0
+- **ufot-dev** — Modelbench Reborn+ / MicroMove development
+- Community contributors and testers
+
+---
+
+### Development Note
+
+This project is currently heavily AI-assisted. The goal is to keep models compatible with Mine-imator while iterating on controller systems and practical fixes.
+
+---
+
+### License
+
+MIT License  
+See the [LICENSE](LICENSE) file for full details.
+Copyright (c) Nimi (Original Modelbench)
+
+Copyright (c) Swooplezz (ModelbenchCB v1.1.0)
+
+Copyright (c) 2026 ufot-dev (Modelbench MicroMove)
+---
+
+**Happy modeling!**
