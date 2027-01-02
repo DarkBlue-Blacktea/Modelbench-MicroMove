@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Status:</b> AC V2.1 Controller Core<br>
-  A focused branch of Modelbench with Animation Controller support and targeted improvements.
+  A branch of Modelbench focused on Animation Controllers and practical improvements.
 </p>
 
 <p align="center">
@@ -25,10 +25,10 @@
 
 ### About Modelbench-MicroMove
 
-**Modelbench-MicroMove** is a branch of Modelbench focused on Animation Controllers and practical quality-of-life fixes.  
-It continues the lineage of the original Modelbench → Modelbench Community Build → Modelbench Reborn+, while concentrating on controller systems, geometry correctness, and better input handling (especially for Chinese IME users).
+**Modelbench-MicroMove** is a branch of Modelbench (based on ModelbenchCB) that focuses on Animation Controllers and a set of practical fixes.  
+It keeps the familiar Modelbench workflow while adding controller systems, geometry corrections, and better input handling (especially for Chinese IME users).
 
-This project is primarily AI-assisted (“vibe-coded”) and is intended as a working experimental branch rather than a full redesign of the Modelbench interface.
+This project is primarily AI-assisted and is intended as a working experimental branch.
 
 ---
 
@@ -77,10 +77,8 @@ Source code is also available in this repository (GameMaker project).
 
 ### Project Status
 
-This is an experimental / transitional branch.  
+This is an experimental branch.  
 Core controller functionality and several geometry/input fixes are in place, but some controller editor UI features and full runtime validation are still incomplete.
-
-The project respects the original creators. If **Nimi** or **Swooplezz** request removal, it will be taken down.
 
 ---
 
@@ -88,7 +86,6 @@ The project respects the original creators. If **Nimi** or **Swooplezz** request
 
 - **Nimi** — Original Modelbench
 - **Swooplezz** — ModelbenchCB v1.1.0
-- **DarkBlue-Blacktea** — Modelbench MicroMove development
 - Community contributors and testers
 
 ---
@@ -103,11 +100,12 @@ This project is currently heavily AI-assisted. The goal is to keep models compat
 
 MIT License  
 See the [LICENSE](LICENSE) file for full details.
+
 Copyright (c) Nimi (Original Modelbench)
 
 Copyright (c) Swooplezz (ModelbenchCB v1.1.0)
 
-Copyright (c) 2026 DarkBlue-Blacktea (Modelbench MicroMove)
+Copyright (c) 2026 DarkBlue-Blacktea (Modelbench-MicroMove)
 
 ---
 
