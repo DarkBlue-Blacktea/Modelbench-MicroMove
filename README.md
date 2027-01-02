@@ -107,7 +107,8 @@ Copyright (c) Nimi (Original Modelbench)
 
 Copyright (c) Swooplezz (ModelbenchCB v1.1.0)
 
-Copyright (c) 2026 ufot-dev (Modelbench MicroMove)
+Copyright (c) 2026 DarkBlue-Blacktea (Modelbench MicroMove)
+
 ---
 
 **Happy modeling!**
