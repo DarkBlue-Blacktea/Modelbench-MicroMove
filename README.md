@@ -88,7 +88,7 @@ The project respects the original creators. If **Nimi** or **Swooplezz** request
 
 - **Nimi** — Original Modelbench
 - **Swooplezz** — ModelbenchCB v1.1.0
-- **ufot-dev** — Modelbench Reborn+ / MicroMove development
+- **DarkBlue-Blacktea** — Modelbench MicroMove development
 - Community contributors and testers
 
 ---
